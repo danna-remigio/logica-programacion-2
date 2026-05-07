@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conversión de temeperatura</title>
+</head>
+<body>
+
+<script>
+let numero = prompt("Ingresa la temperaura en grados Celsius: ");
+
+if (numero == "" || numero == null || numero * 1 != numero) {
+    console.log("Error: Ingresa un valor de temperatura valido.");
+} else {
+
+    let kelvin = numero * 1 + 273.15;
+    let fahrenheit = (numero * 9/5) + 32;
+
+    console.log("Tu temperatura en grados Kelvin es: " + kelvin);
+    console.log("Tu temperatura en grados Fahrenheit es: " + fahrenheit);
+}
+</script>
+
+</body>
+</html>
